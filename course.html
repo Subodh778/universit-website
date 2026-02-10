@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Univetsity Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/8a5c68e2d9.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="img/logo.jpg" alt=""></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="Blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+
+        <h1>Our Courses</h1>
+
+    </section>
+
+    <!--Courses-->
+
+    <section class="course">
+        <h1>Courses We Offer</h1>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quia ullam illo est aliquid! Quidem laudantium sed nulla et accusantium, ea voluptas hic sunt architecto. Harum aspernatur delectus laudantium dolorem ullam.</p>
+    </section>
+    
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate hic eum, sunt reprehenderit omnis sit facilis voluptatem, tenetur ad sint molestias ullam in quam cum esse nam minus id officiis.</p>
+            </div>
+            
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate hic eum, sunt reprehenderit omnis sit facilis voluptatem, tenetur ad sint molestias ullam in quam cum esse nam minus id officiis.</p>
+            </div>
+            
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate hic eum, sunt reprehenderit omnis sit facilis voluptatem, tenetur ad sint molestias ullam in quam cum esse nam minus id officiis.</p>
+            </div>
+        </div>
+
+<!---facilities--->
+
+<section class="facilities">
+
+    <h1>Our Facilities</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit voluptatem, quod maiores vel ullam incidunt ea in, unde, assumenda minus sint dignissimos accusamus repellat perspiciatis asperiores nihil? Quidem, cumque dolore?</p>
+
+    <div class="row">
+        <div class="facilities-col">
+            <img src="img/library.jpg">
+            <h3>World Class Library</h3>
+            <p>lorem ipsum dolor sit amet, consectetur adipisci elit.
+                Pellentesque aliquet turpis nulla</p>
+        </div>
+        <div class="facilities-col">
+            <img src="img/basketball.jpg">
+            <h3>Largest Play Ground</h3>
+            <p>lorem ipsum dolor sit amet, consectetur adipisci elit.
+                Pellentesque aliquet turpis nulla</p>
+        </div>
+        <div class="facilities-col">
+            <img src="img/cafetria.jpg">
+            <h3>Tasty And Healthy Food</h3>
+            <p>lorem ipsum dolor sit amet, consectetur adipisci elit.
+                Pellentesque aliquet turpis nulla</p>
+        </div>
+    </div>
+</section>
+
+
+<!--Footer-->
+<section class="footer">
+    <h4>About Us</h4>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eos voluptatibus repellat ipsum voluptatem culpa error exercitationem esse <br> facilis itaque maiores doloribus quia corporis reprehenderit reiciendis distinctio, minima, hic necessitatibus magni.</p>
+    <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+    </div>
+    <p>Made With <i class="fa-regular fa-heart"></i> By Easy Tutorials</p>
+</section>
+
+
+<!------javaScript for toggle menu------>
+
+    <script>
+        var navLinks = document.getElementById("navLinks")
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+
+</body>
+</html>
